@@ -1,7 +1,7 @@
 {
   "name": "bfhl-api",
   "version": "1.0.0",
-  "description": "REST API for VIT Full Stack assignment",
+  "description": "REST API for Bajaj Vit ",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -12,9 +12,10 @@
     "rest-api",
     "nodejs",
     "express",
-    "vit"
+    "vit",
+    "bajaj"
   ],
-  "author": "Your Name",
+  "author": "Ankush Mitra",
   "license": "MIT",
   "dependencies": {
     "cors": "^2.8.5",
@@ -27,3 +28,4 @@
     "node": ">=14.0.0"
   }
 }
+
